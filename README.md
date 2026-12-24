@@ -1,3 +1,14 @@
+<!-- LORDMANUEL_FORK_NOTICE_V1 -->
+> [!NOTE]
+> **FORK DE TERCEROS · LABORATORIO LORDMANUEL**  
+> Este repositorio es un fork de [code-chat-br/whatsapp-api](https://github.com/code-chat-br/whatsapp-api), no un proyecto original de LORDMANUEL.  
+> **Licencia:** `Apache-2.0` (según GitHub; prevalece el archivo de licencia original).  
+> **Estado:** referencia en evaluación; las funciones y cambios de este fork no están certificados.  
+> **Trabajo previsto:** Evaluar integración autorizada de notificaciones y webhooks, consentimiento, límites de envío y protección de datos; preferir API oficial cuando corresponda.  
+> Se conservan los créditos, historial y documentación del proyecto original. Los cambios propios se identificarán mediante commits y notas de versión; no se altera la licencia upstream.
+
+---
+
 </br>
 <hr style="height: 5px;background: #007500;margin: 20px 0;box-shadow: 0px 3px 5px 0px rgb(204 204 204);">
 
